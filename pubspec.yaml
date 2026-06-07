@@ -1,0 +1,50 @@
+name: laundry_app
+description: "A comprehensive laundry management system with rule-based scheduling, digital payments, and real-time tracking."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^2.31.0
+  firebase_auth: ^4.19.5
+  cloud_firestore: ^4.17.3
+  firebase_storage: ^11.7.5
+  firebase_messaging: ^14.9.2
+
+  # State Management & Utilities
+  provider: ^6.1.2
+  shared_preferences: ^2.2.3
+  intl: ^0.20.2
+  http: ^1.2.1
+
+  # UI & Visualization
+  fl_chart: ^0.68.0
+  table_calendar: ^3.0.9
+  qr_flutter: ^4.1.0
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/json/
+    - assets/fonts/
+    - lib/localization/en.json
+    - lib/localization/fil.json
